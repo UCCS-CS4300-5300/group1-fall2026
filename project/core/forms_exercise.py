@@ -15,6 +15,7 @@ class ExerciseInputForm(forms.Form):
         ("lunges", "Lunges"),
         ("butterfly_stretch", "Butterfly Stretch"),
         ("shoulder_stretch", "Shoulder Stretch"),
+        ("calf_stretch", "Calf Stretch"),
     ]
 
     REPETITION_EXERCISES = {
@@ -29,6 +30,7 @@ class ExerciseInputForm(forms.Form):
         "planks",
         "butterfly_stretch",
         "shoulder_stretch",
+        "calf_stretch",
     }
 
     DISTANCE_EXERCISES = {
