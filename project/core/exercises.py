@@ -16,9 +16,7 @@ EXERCISES = {
     "walking":           {"input_type": DISTANCE, "split": {"endurance": 100}},
     "jogging":           {"input_type": DISTANCE, "split": {"dexterity": 20, "endurance": 80}},
     "running":           {"input_type": DISTANCE, "split": {"dexterity": 30, "endurance": 70}},
-    "calf_stretch": {
-        "input_type": DURATION,
-        "split": {"dexterity": 100},
+    "calf_stretch":      {"input_type": DURATION, "split": {"dexterity": 100},
     },
 
 }
