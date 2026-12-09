@@ -172,6 +172,19 @@ EXERCISES = {
     "elliptical":        _exercise(DURATION, {"endurance": 100}, (_WS, _WK, _CD), "Cardio"),
     "stair_climbing":    _exercise(DURATION, {"strength": 20, "endurance": 80}, (_WK,), "Cardio"),
     "rowing_machine":    _exercise(DURATION, {"strength": 30, "endurance": 70}, (_WK,), "Cardio"),
+
+    # ---- Sportacus Exercises-------------------------------------------------------------------------------------------------------
+    "tricep_push_ups":     _exercise(REPS, {"strength": 85, "endurance": 15}, (_WU, _WK), "Arms"),
+    "clap_push_ups":       _exercise(REPS, {"strength": 70, "dexterity": 30}, (_WU, _WK), "Chest"),
+    "360_push_ups":        _exercise(REPS, {"strength": 60, "dexterity": 30, "endurance": 10}, (_WU, _WK), "Chest"),
+    "one_arm_push_ups":    _exercise(REPS, {"strength": 85, "dexterity": 15}, (_WU, _WK), "Chest"),
+    "explosive_push_ups":  _exercise(REPS, {"strength": 70, "dexterity": 30}, (_WU, _WK), "Chest"),
+    "planche_push_ups":    _exercise(REPS, {"strength": 85, "endurance": 15}, (_WU, _WK), "Shoulders"),
+    "basketball_push_ups": _exercise(REPS, {"strength": 70, "dexterity": 30}, (_WU, _WK), "Chest"),
+    "cartwheels":          _exercise(REPS, {"dexterity": 70, "strength": 30}, (_WK,), "Mobility"),
+    "front_flip":          _exercise(REPS, {"dexterity": 70, "strength": 30}, (_WK,), "Mobility"),
+    "back_flip":           _exercise(REPS, {"dexterity": 70, "strength": 30}, (_WK,), "Mobility"),
+    "handstand":           _exercise(DURATION, {"strength": 50, "dexterity": 50}, (_WK,), "Shoulders"),
 }
 
 # How much effort each unit is worth, so different exercise types are comparable.
